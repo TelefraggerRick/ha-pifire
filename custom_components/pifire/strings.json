@@ -1,0 +1,12 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to PiFire Smoker",
+        "data": {
+          "host": "IP Address or Hostname"
+        }
+      }
+    }
+  }
+}

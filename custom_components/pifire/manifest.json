@@ -1,0 +1,11 @@
+{
+  "domain": "pifire",
+  "name": "PiFire Smoker",
+  "version": "1.0.0",
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "documentation": "https://github.com/TelefraggerRick/ha-pifire",
+  "issue_tracker": "https://github.com/TelefraggerRick/ha-pifire/issues",
+  "codeowners": ["@TelefraggerRick"],
+  "requirements": []
+}
